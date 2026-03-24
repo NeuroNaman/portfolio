@@ -1335,7 +1335,7 @@ const projects = [
     category: "Healthcare AI",
     description:
       "AI diagnostic intelligence system featuring disease prediction, ResNet18 skin classification, a RAG medical assistant, and medicine recommendations.",
-    image: "/public/image4.png",
+    image: "/projects/image4.png",
     tags: [
       "Python",
       "PyTorch",
@@ -1362,7 +1362,7 @@ const projects = [
     category: "Data Science",
     description:
       "Real estate analytics engine predicting housing prices and recommending properties using advanced machine learning pipelines.",
-    image: "/public/image.png",
+    image: "/projects/image.png",
     tags: [
       "Python",
       "Scikit-learn",
@@ -1387,7 +1387,7 @@ const projects = [
     category: "Generative AI",
     description:
       "Multi-agent RAG document intelligence system enabling semantic search and rapid natural language queries across complex documents.",
-    image: "/public/image1.png",
+    image: "/projects/image1.png",
     tags: [
       "Python",
       "FastAPI",

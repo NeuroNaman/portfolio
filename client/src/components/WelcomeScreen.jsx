@@ -28,11 +28,11 @@ const WelcomeScreen = ({ onWelcomeComplete }) => {
   };
 
   const currentColors = colors[theme] || colors.dark;
-  const portfolioUrl = "www.devlyhub.in";
+  // const portfolioUrl = "www.devlyhub.in";
   const welcomeMessages = [
-    "Crafting digital experiences",
-    "Software Engineer",
-    "Full-stack development"
+    "Building Intelligent AI Systems",
+    "AI & Machine Learning Engineer",
+    "Turning Data into Smart Solutions"
   ];
 
   useEffect(() => {
